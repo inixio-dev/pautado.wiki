@@ -1,1 +1,6 @@
-Welcome to the pautado wiki!
+Pautado is a web tool for translating subtitles as a team, made for audiovisual translators. Try it at [pautado.app](https://pautado.app); to run your own server, see the [README](https://github.com/inixio-dev/pautado#readme).
+
+## Guides
+
+- **[Editor guide](Editor-guide)**: translating, reviewing, timing, quality warnings and working as a team.
+- **[Guía para editores](Guía-para-editores)**: la misma guía en español.
