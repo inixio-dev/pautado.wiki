@@ -63,6 +63,60 @@ If you open another line with unsaved changes, Pautado saves the previous one fi
 
 While you edit a line, its start and end in the **Time** column become fields. Type them as `hours:minutes:seconds,milliseconds`, for example `00:01:02,500`. The duration and CPS update as you type, and they are saved with the same buttons. If the end comes before the start, or a time cannot be read, Pautado explains it and does not save.
 
+You can also change the timing by dragging on the [timeline](#the-timeline), or with the keyboard there.
+
+## The timeline
+
+Above the list, the timeline shows each subtitle as a block against time. On a computer screen it stays at the top while you scroll the list.
+
+- **Each block** shows the first words of the translation, or of the original in italics while it is not translated.
+- **Subtitles that overlap** go on separate rows, so you can see the overlap.
+- **Quality warnings**: `!` marks a warning and `!!` with a red border marks an error.
+- **A subtitle someone else is editing** has a dashed border and stripes in their [colour](#working-as-a-team), with their name.
+- **Below the track**, Pautado shows the number, times and warnings of the block under the pointer or the keyboard focus.
+
+Picking a block selects its row in the list and scrolls to it; with a video open, the video jumps to its start.
+
+**Zoom** goes from the whole file down to 5 seconds (whole file, 10 min, 5 min, 1 min, 30 s, 10 s and 5 s); it starts at 1 minute. Use the **−** and **+** buttons, the `−` and `+` keys, or `Ctrl` (`⌘` on a Mac) and the mouse wheel.
+
+### Moving subtitles on the timeline
+
+Anyone who can edit the translation can move a subtitle, unless someone else has it open.
+
+1. Click the block to select it. Its edges show two handles.
+2. Drag a **handle** to move the start or the end, or drag the **block** to move the whole subtitle without changing its length.
+3. Let go: the change is saved.
+
+While you drag, an edge stops on the edges of the neighbouring subtitles, at the project's minimum gap before or after them, and on the video's playhead, so a subtitle can start exactly where you paused the video. A subtitle can't be shorter than 40 ms.
+
+The change is saved like a typed time: Pautado locks the line for a moment, checks it and saves it, and everyone else sees it at once. If the line is the one you are editing, the new times go into its fields instead, and are saved with **Save**.
+
+### Timeline keyboard
+
+| Action | Keyboard |
+|---|---|
+| Go to the previous or next subtitle | `←` / `→` |
+| Go to the first or last subtitle | `Home` / `End` |
+| Zoom in or out | `+` / `−` |
+| Reach the edges of the selected subtitle | `Tab` |
+| Move the focused edge by 40 ms | `←` / `→` |
+| Move the focused edge by 1 s | `Shift` + `←` / `→` |
+| Move the whole selected subtitle | `Alt` + `←` / `→` (`Option` on a Mac) |
+| Undo the moves not saved yet | `Esc` on the edge |
+
+Keyboard moves are saved when you pause for a moment or when you leave the subtitle.
+
+## Watching the video
+
+To translate with the picture, click **Watch the video** above the timeline and choose the video file, or drop it there. The video **plays on your device and is never uploaded**: everyone opens their own copy, and you need to open it again after reloading the page.
+
+- **The subtitle shows over the video**: the translation, or the original in italics while it is not translated. While you edit a line, it shows your text as you type.
+- **The row on screen** is marked with ▶ in the list, and a line on the timeline follows playback.
+- **Opening a line**, or picking it on the timeline, jumps the video to its start.
+- **Change video** and **Close video** are under the player.
+
+Use an **MP4 (H.264)** or **WebM** file. If your browser cannot play the file, Pautado says so; try another version of the video in one of those formats.
+
 ## Finding lines
 
 - **Filters**: *All*, *Untranslated*, *Issues* and *Edited by me*, each with its count.
@@ -90,6 +144,8 @@ An owner can change these limits in the project's **Settings → Subtitling rule
 
 Pautado works in real time: other people's changes appear on your screen without reloading.
 
+- **Who is here**: the header shows a circle with the initials of everyone else who has the translation open, in their colour, updated as people come and go.
+- **Everyone has their own colour**: the *"is editing"* label, the bar beside the row they have open and their block on the timeline use it. It is the same in every project unless it clashes with another member's: then whoever has had their account longer keeps it, and the other person gets a free one. In a project of up to eight people nobody shares a colour.
 - **A line someone else is editing** shows *"Ana is editing"* and cannot be opened until they save it, cancel or close the tab.
 - **A reviewer can release** a locked line with **Release**, for example when someone left it open and went away.
 - **If your line is taken over while you edit it**, you see *"Ana took over this subtitle. Copy your text before closing."* Your draft stays there so you can copy it.

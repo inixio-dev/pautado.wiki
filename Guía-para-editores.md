@@ -63,6 +63,60 @@ Si abres otra línea con cambios sin guardar, Pautado guarda la anterior antes d
 
 Mientras editas una línea, su inicio y su fin en la columna **Tiempo** se convierten en campos. Escríbelos con el formato `horas:minutos:segundos,milisegundos`, por ejemplo `00:01:02,500`. La duración y los CPS se recalculan al escribir, y se guardan con los mismos botones. Si el fin queda antes del inicio o el formato no se entiende, Pautado avisa y no guarda.
 
+También puedes cambiar los tiempos arrastrando en la [línea de tiempo](#la-línea-de-tiempo), o allí con el teclado.
+
+## La línea de tiempo
+
+Encima de la lista, la línea de tiempo muestra cada subtítulo como un bloque sobre el tiempo. En la pantalla de un ordenador se queda arriba mientras recorres la lista.
+
+- **Cada bloque** muestra las primeras palabras de la traducción, o del original en cursiva mientras no está traducido.
+- **Los subtítulos que se solapan** van en filas distintas, para que el solape se vea.
+- **Avisos de calidad**: `!` marca un aviso, y `!!` con el borde rojo, un error.
+- **Un subtítulo que otra persona está editando** tiene el borde discontinuo y rayas en su [color](#trabajar-en-equipo), con su nombre.
+- **Debajo de la pista**, Pautado muestra el número, los tiempos y los avisos del bloque que tienes bajo el puntero o el foco del teclado.
+
+Al elegir un bloque se selecciona su fila en la lista y la lista se desplaza hasta ella; si tienes un vídeo abierto, salta a su inicio.
+
+El **zoom** va de todo el archivo a 5 segundos (todo el archivo, 10 min, 5 min, 1 min, 30 s, 10 s y 5 s); empieza en 1 minuto. Usa los botones **−** y **+**, las teclas `−` y `+`, o `Ctrl` (`⌘` en Mac) y la rueda del ratón.
+
+### Mover subtítulos en la línea de tiempo
+
+Cualquiera que pueda editar la traducción puede mover un subtítulo, salvo que otra persona lo tenga abierto.
+
+1. Haz clic en el bloque para seleccionarlo. En sus bordes aparecen dos asas.
+2. Arrastra un **asa** para mover el inicio o el fin, o arrastra el **bloque** para mover el subtítulo entero sin cambiar su duración.
+3. Suelta: el cambio se guarda.
+
+Mientras arrastras, un borde se detiene en los bordes de los subtítulos vecinos, a la separación mínima del proyecto antes o después de ellos y en el cabezal del vídeo, así que un subtítulo puede empezar justo donde has parado el vídeo. Un subtítulo no puede durar menos de 40 ms.
+
+El cambio se guarda como un tiempo escrito a mano: Pautado bloquea la línea un momento, la comprueba y la guarda, y los demás lo ven al instante. Si es la línea que estás editando, los tiempos nuevos van a sus campos y se guardan con **Guardar**.
+
+### Teclado en la línea de tiempo
+
+| Acción | Teclado |
+|---|---|
+| Ir al subtítulo anterior o siguiente | `←` / `→` |
+| Ir al primero o al último | `Inicio` / `Fin` |
+| Acercar o alejar | `+` / `−` |
+| Llegar a los bordes del subtítulo seleccionado | `Tab` |
+| Mover el borde con el foco 40 ms | `←` / `→` |
+| Mover el borde con el foco 1 s | `Mayús` + `←` / `→` |
+| Mover el subtítulo seleccionado entero | `Alt` + `←` / `→` (`Opción` en Mac) |
+| Deshacer los movimientos aún sin guardar | `Esc` en el borde |
+
+Lo que mueves con el teclado se guarda cuando paras un momento o cuando sales del subtítulo.
+
+## Ver el vídeo
+
+Para traducir con la imagen, pulsa **Ver el vídeo** encima de la línea de tiempo y elige el archivo, o suéltalo ahí. El vídeo **se reproduce en tu equipo y nunca se sube**: cada persona abre su propia copia, y hay que volver a abrirlo al recargar la página.
+
+- **El subtítulo aparece sobre el vídeo**: la traducción, o el original en cursiva mientras no está traducido. Mientras editas una línea, muestra tu texto según escribes.
+- **La fila que está en pantalla** se marca con ▶ en la lista, y una línea en la línea de tiempo sigue la reproducción.
+- **Al abrir una línea**, o elegirla en la línea de tiempo, el vídeo salta a su inicio.
+- **Cambiar vídeo** y **Cerrar vídeo** están debajo del reproductor.
+
+Usa un archivo **MP4 (H.264)** o **WebM**. Si tu navegador no puede reproducirlo, Pautado te lo dice; prueba con otra versión del vídeo en uno de esos formatos.
+
 ## Encontrar líneas
 
 - **Filtros**: *Todos*, *Sin traducir*, *Con avisos* y *Editados por mí*, cada uno con su número.
@@ -90,6 +144,8 @@ Un propietario puede cambiar estos límites en **Ajustes → Normas de subtitula
 
 Pautado funciona en tiempo real: los cambios de los demás aparecen en tu pantalla sin recargar.
 
+- **Quién está**: la cabecera muestra un círculo con las iniciales de cada persona que tiene la traducción abierta, en su color, y se actualiza según entran y salen.
+- **Cada persona tiene su color**: lo usan la etiqueta *«está editando»*, la barra junto a la fila que tiene abierta y su bloque en la línea de tiempo. Es el mismo en todos los proyectos salvo que coincida con el de otro miembro: entonces lo conserva quien tiene la cuenta desde hace más tiempo, y la otra persona recibe uno libre. En un proyecto de hasta ocho personas nadie comparte color.
 - **Una línea que otra persona está editando** muestra *«Ana está editando»* y no se puede abrir hasta que la guarde, la cancele o cierre la pestaña.
 - **Un revisor puede liberar** una línea bloqueada con **Liberar**, por ejemplo si alguien la dejó abierta y se fue.
 - **Si te quitan la línea mientras la editas**, verás *«Ana ha tomado este subtítulo. Copia tu texto antes de cerrar.»* Tu borrador sigue ahí para que lo copies.
