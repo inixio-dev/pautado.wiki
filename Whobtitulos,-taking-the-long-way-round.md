@@ -1,6 +1,6 @@
 *[Versión en español](Whobtitulos,-el-origen-de-todo)*
 
-## A project that comes from afar
+## Whobtitulos, taking the long way round
 
 To understand Pautado, you first need to understand what **Whobtitulos** was. In 2021, a small group of fans of the British series _Doctor Who_ (on air since 1963) struggled every week to have Spanish subtitles for the new episode ready in time. They couldn't find a simple way for several people to translate the same episode at once: they split the episode up by hand, but nobody really knew what anyone else was translating. Talking with them, we came up with the idea for Whobtitulos: a website that let several translators work on the same episode at the same time, and where, once published, anyone could read the subtitles.
 
