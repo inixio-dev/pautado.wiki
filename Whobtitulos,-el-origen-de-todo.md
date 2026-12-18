@@ -1,3 +1,5 @@
+*[English version](Whobtitulos,-where-it-all-began)*
+
 ## Un proyecto que viene de lejos
 
 Creo que para entender **Pautado** hace falta entender antes qué fue **Whobtitulos**. En 2021, un pequeño grupo de fans de la serie británica _Doctor Who_, en antena desde 1963, luchaba cada semana por tener a tiempo en español los subtítulos del nuevo episodio. No encontraban una forma sencilla de traducir entre varios a la vez un mismo episodio: se repartían a mano las partes, pero nadie sabía bien qué estaba traduciendo cada uno. Hablando con ellos surgió la idea de Whobtitulos: una web que permitía a varios traductores trabajar a la vez sobre el mismo episodio y en la que, una vez publicados, cualquiera podía consultar los subtítulos.

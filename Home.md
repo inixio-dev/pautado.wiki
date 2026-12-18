@@ -7,4 +7,5 @@ Pautado is a web tool for translating subtitles as a team, made for audiovisual 
 
 ## About the project
 
-- **[Whobtitulos, el origen de todo](Whobtitulos,-el-origen-de-todo)**: the story behind Pautado, in Spanish.
+- **[Whobtitulos, where it all began](Whobtitulos,-where-it-all-began)**: the story behind Pautado.
+- **[Whobtitulos, el origen de todo](Whobtitulos,-el-origen-de-todo)**: la misma historia en español.
