@@ -4,3 +4,7 @@ Pautado is a web tool for translating subtitles as a team, made for audiovisual 
 
 - **[Editor guide](Editor-guide)**: translating, reviewing, timing on the timeline, watching the video, quality warnings and working as a team.
 - **[Guía para editores](Guía-para-editores)**: la misma guía en español.
+
+## About the project
+
+- **[Whobtitulos, el origen de todo](Whobtitulos,-el-origen-de-todo)**: the story behind Pautado, in Spanish.
